@@ -1,0 +1,23 @@
+{
+  "name": "itonline-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/54FiftyFour/IT-submissions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/54FiftyFour/IT-submissions/issues"
+  },
+  "homepage": "https://github.com/54FiftyFour/IT-submissions#readme",
+  "description": "",
+  "dependencies": {
+    "tailwindcss": "^4.3.0"
+  }
+}
